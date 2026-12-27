@@ -1,0 +1,6 @@
+{
+  "name": "नालंदा BPSC",
+  "description": "हिंदी माध्यम में BPSC CCE परीक्षा की शुरुआत से तैयारी के लिए आपका व्यक्तिगत शिक्षक, नोट्स निर्माता, मॉक टेस्ट और रिवीज़न साथी।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
